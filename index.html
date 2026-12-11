@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTOZONE — Мир автомобилей</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">AUTO<span>ZONE.</span></a>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Главная</a>
+            <a href="#cars">Автомобили</a>
+            <a href="#about">О нас</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">THE WORLD OF AUTOMOBILES</p>
+            <h1>DRIVE YOUR<br><span>DREAM.</span></h1>
+            <p class="hero-description">
+                Открой для себя мир мощных двигателей,
+                невероятного дизайна и настоящей скорости.
+            </p>
+            <a href="#cars" class="main-btn">Смотреть автомобили ↗</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Porsche sports car">
+            <div class="image-label">
+                <span>01 / 05</span>
+                <span>PURE PERFORMANCE</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="cars-section" id="cars">
+        <div class="section-heading">
+            <div>
+                <p class="subtitle">OUR COLLECTION</p>
+                <h2>Выбери свой <span>автомобиль.</span></h2>
+            </div>
+            <p class="section-description">
+                Подборка автомобилей, которые сочетают
+                стиль, технологии и производительность.
+            </p>
+        </div>
+
+        <div class="cars-grid">
+            <article class="car-card">
+                <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=900&q=85" alt="Porsche">
+                <div class="car-info">
+                    <p>PORSCHE</p>
+                    <h3>911 Carrera</h3>
+                    <div class="car-bottom">
+                        <span>Спортивный</span>
+                        <button class="details-btn" data-car="Porsche 911 Carrera">Подробнее ↗</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85" alt="Mercedes">
+                <div class="car-info">
+                    <p>MERCEDES-BENZ</p>
+                    <h3>AMG GT</h3>
+                    <div class="car-bottom">
+                        <span>Премиум</span>
+                        <button class="details-btn" data-car="Mercedes-AMG GT">Подробнее ↗</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85" alt="BMW">
+                <div class="car-info">
+                    <p>BMW</p>
+                    <h3>M4 Competition</h3>
+                    <div class="car-bottom">
+                        <span>Мощность</span>
+                        <button class="details-btn" data-car="BMW M4 Competition">Подробнее ↗</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Luxury car">
+        </div>
+
+        <div class="about-content">
+            <p class="subtitle">ABOUT AUTOZONE</p>
+            <h2>Автомобили — это больше, чем просто <span>транспорт.</span></h2>
+            <p>
+                AUTOZONE — место для настоящих любителей автомобилей.
+                Мы рассказываем о легендарных моделях, новых технологиях
+                и машинах, которые вдохновляют.
+            </p>
+            <a href="#contact" class="main-btn">Связаться с нами ↗</a>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <p class="subtitle">GET IN TOUCH</p>
+        <h2>Есть вопросы? <span>Напиши нам.</span></h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Твоё имя" required>
+            <input type="email" id="email" placeholder="Твой email" required>
+            <textarea id="message" placeholder="Твоё сообщение" required></textarea>
+            <button type="submit" class="main-btn">Отправить сообщение ↗</button>
+        </form>
+
+        <p id="formStatus"></p>
+    </section>
+
+    <footer>
+        <a href="#" class="logo">AUTO<span>ZONE.</span></a>
+        <p>© 2026 AUTOZONE. All rights reserved.</p>
+        <a href="#home">Наверх ↑</a>
+    </footer>
+
+</body>
+</html>
